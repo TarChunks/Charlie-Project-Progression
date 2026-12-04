@@ -15,12 +15,19 @@ Pictured below: Materials with textures and normals applied to them (in the foll
 <img width="445" height="861" alt="Screenshot 2026-12-04 114138" src="https://github.com/user-attachments/assets/c38d2a4a-280f-462c-a2fc-d2fdd6de2a94" />
 <img width="450" height="848" alt="Screenshot 2026-12-04 114153" src="https://github.com/user-attachments/assets/55874556-8634-4a8b-b53e-abdebb3bc5e1" />\
 \
-Pictured below: Shader Graphs of each material (in the following order, walls/wall corners, floors, UFO body)\
+Pictured below: Shader Graphs of each material (in the following order, walls/wall corners, floors, UFO body) note the toggles that are used to toggle the textures and normals on and off\
+<img width="436" height="295" alt="Screenshot 2026-12-04 114658" src="https://github.com/user-attachments/assets/a9c972f5-faf4-407f-8b4a-18d1d56fbcc0" />\
+<img width="569" height="351" alt="Screenshot 2026-12-04 114827" src="https://github.com/user-attachments/assets/950d4125-7732-4a35-801e-b01263f70714" />\
+<img width="476" height="330" alt="Screenshot 2026-12-04 114838" src="https://github.com/user-attachments/assets/c1000e6b-c2f6-4b9c-a372-292052b9e237" />\
 \
-Pictured below: C# coding fragment of the key input that toggles textures and normals on all game objects\<img width="450" height="851" alt="Screenshot 2026-12-04 113319" src="https://github.com/user-attachments/assets/32857ddc-732a-474c-b19c-0a76f1b91a36" />
-
+Pictured below: C# coding fragment of the key input that toggles textures and normals on all game objects\
+<img width="750" height="253" alt="Screenshot 2026-12-04 115023" src="https://github.com/user-attachments/assets/293755fd-1e13-4318-b170-2b4ab830c5df" />\
+<img width="798" height="403" alt="Screenshot 2026-12-04 115037" src="https://github.com/user-attachments/assets/c0fc56e3-2739-4b22-95b9-8901f8cfd2a0" />\
+<img width="465" height="371" alt="Screenshot 2026-12-04 115058" src="https://github.com/user-attachments/assets/b0a00607-968f-4bcf-bad3-d4e989fd7f31" />\
 \
 Pictured below: Star Crash with and without textures and normals\
+<img width="1089" height="613" alt="Screenshot 2026-12-04 115213" src="https://github.com/user-attachments/assets/742d9ef1-62ff-40c2-be80-f8ea93433427" />\
+<img width="1091" height="610" alt="Screenshot 2026-12-04 115228" src="https://github.com/user-attachments/assets/2062957a-cbf1-4e8b-bc1c-8fc559533c0b" />\
 \
 Part 2:\
 \
