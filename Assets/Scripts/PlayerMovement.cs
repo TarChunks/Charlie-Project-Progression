@@ -69,6 +69,10 @@ public class PlayerMovement : MonoBehaviour
         xPos = transform.position.x;
         yPos = transform.position.y;
         zPos = transform.position.z;
+        MaterialT1.SetFloat("_TextureToggle", 1.0f);
+        MaterialT2.SetFloat("_TextureToggle", 1.0f);
+        MaterialT3.SetFloat("_TextureToggle", 1.0f);
+        MaterialT4.SetFloat("_TextureToggle", 1.0f);
     }
 
     //checks if keys are held
