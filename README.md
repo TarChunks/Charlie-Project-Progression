@@ -10,10 +10,15 @@ Part 1:\
 Multiple objects in Star Crash have been given proper texturing and normal mapping to make the game more visually interesting and prevent the game from appearing flat. Game objects given both textures and normals include the walls, flooring and the body of the UFO. All textures were made using Adobe Substance 3D Painter. The textures applied to these game objects are colourless so that their tints could be manually adjusted and tweaked using Shader Graph. I chose to do this because I wanted the opportunity to see how these textures would look like in Unity's engine before choosing what colour they'd be. All textures and normals can be disabled while playing the game by pressing the T key.\
 \
 Pictured below: Materials with textures and normals applied to them (in the following order, walls, wall corners, floors, UFO body)\
+<img width="448" height="864" alt="Screenshot 2026-12-04 113304" src="https://github.com/user-attachments/assets/dc92d47f-9077-492c-a29a-5ff99d1b7a3b" />
+<img width="450" height="851" alt="Screenshot 2026-12-04 113319" src="https://github.com/user-attachments/assets/8833f1d0-659c-4a8c-88eb-23b877408f4f" />\
+<img width="445" height="861" alt="Screenshot 2026-12-04 114138" src="https://github.com/user-attachments/assets/c38d2a4a-280f-462c-a2fc-d2fdd6de2a94" />
+<img width="450" height="848" alt="Screenshot 2026-12-04 114153" src="https://github.com/user-attachments/assets/55874556-8634-4a8b-b53e-abdebb3bc5e1" />\
 \
 Pictured below: Shader Graphs of each material (in the following order, walls/wall corners, floors, UFO body)\
 \
-Pictured below: C# coding fragment of the key input that toggles textures and normals on all game objects\
+Pictured below: C# coding fragment of the key input that toggles textures and normals on all game objects\<img width="450" height="851" alt="Screenshot 2026-12-04 113319" src="https://github.com/user-attachments/assets/32857ddc-732a-474c-b19c-0a76f1b91a36" />
+
 \
 Pictured below: Star Crash with and without textures and normals\
 \
