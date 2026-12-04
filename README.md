@@ -33,23 +33,34 @@ Part 2:\
 \
 Particle Systems:\
 Star Crash has had two particle systems added to it that serve different purposes. Every falling star now has a particle system that spawns yellow particles as it falls to give the stars more visual flair. When the players shield is destroyed by a star particles pour out into the air to visualise the shield shattering into pieces. Notably the particle system is deactivated as soon as the invulnerability period after the shield is destroyed ends, which makes it a useful visual indicator that the invulnerability period is over and any hit will now kill you.\
+\
 Pictured below: The particle texture used for both implemented particle systems\
+<img width="1024" height="1024" alt="Spark Texture" src="https://github.com/user-attachments/assets/a33482da-bd30-4457-a8e2-7ab7fb047f95" />\
 \
 Pictured below: The code for the shield that causes the particles to disappear when the invulnerability timer expires\
+<img width="1091" height="610" alt="Screenshot 2026-12-04 115228" src="https://github.com/user-attachments/assets/149914c6-214f-4bc0-b8ae-21f32591a6c7" />\
+<img width="805" height="244" alt="Screenshot 2026-12-04 120015" src="https://github.com/user-attachments/assets/23666550-ec7b-4f55-ad90-5868babe091d" />\
+<img width="464" height="77" alt="Screenshot 2026-12-04 115944" src="https://github.com/user-attachments/assets/8f97e1ff-8a6f-4f2f-bf99-61becbe4f126" />\
+<img width="1012" height="117" alt="Screenshot 2026-12-04 115958" src="https://github.com/user-attachments/assets/f7ac4477-42bc-4e00-8223-99d1621037a0" />\
 \
 Decals:\
 Star Crash has decals that are applied to the floor through code. A prefab of a decal projector containing a crater texture was made. Then the script for the star was changed so that a decal projector is spawned whenever a star hits the floor. This makes the ground look more interesting and dynamic.\
 \
 Pictured below: The texture used for the decal in Star Crash.\
+<img width="1024" height="1024" alt="Decal Texture Transparent" src="https://github.com/user-attachments/assets/f9dee38d-a78a-475f-b8dc-551de0782c43" />\
 \
 Pictured below: The code that spawns decal projectors when stars hit the ground.\
+<img width="296" height="24" alt="Screenshot 2026-12-04 120203" src="https://github.com/user-attachments/assets/d1505218-8778-4c86-83ce-0118e48da0bd" />\
+<img width="1070" height="158" alt="Screenshot 2026-12-04 120212" src="https://github.com/user-attachments/assets/c7a869ab-cdf4-45a5-beba-95bc285d7bc3" />\
 \
 Scrolling Texture:\
 A vertically scrolling texture has been added to the shield the player can pick up. This extra animation makes the game a little more lively looking.\
 \
-Pictured below: The grey texture with a white line that scrolls around the shield\
+Pictured below: The grey shield texture with a white line that scrolls that indicates the rotation\
+<img width="1024" height="1024" alt="Shield Texture Final" src="https://github.com/user-attachments/assets/20c910f3-e710-4290-8cbc-c664ffde33bd" />\
 \
 Pictured below: The Shader Graph of the shield texture\
+<img width="449" height="301" alt="Screenshot 2026-12-04 120428" src="https://github.com/user-attachments/assets/5b903597-2c82-4d4c-b6f4-71e9943900eb" />\
 \
 Reflection:\
 I feel no need to beat around the bush, Star Crash is a game that was conceptualised, designed and created in a rush that sought to meet all of the criteria for the Computer Graphics projects with as little time spent and as little wiggle room that could lead to catastrophic time losses as possible. Because of this there really isn’t much in terms of dropped mechanics as my thought process was mostly dedicated towards thinking of the utilitarian basic needs of a project of this type rather than the kind of extra, out of the box ideas that would end up being scrapped. The only conceptualised feature that failed to make it to the final game was a particle system that would spray sparks whenever you bumped into the wall. As I had already implemented two different particle systems I figured that implementing a third wouldn’t do much to show off any unique skills I learned and it did not provide a practical gameplay element in the same way that the particle system attached to the invincibility frames of the shield did so it was ultimately dropped.\
