@@ -14,6 +14,7 @@ public class Star : MonoBehaviour
     float zval = 0.05f;
 
     public GameObject Crater;
+    public GameObject Particles;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -52,6 +53,7 @@ public class Star : MonoBehaviour
 
     void Explode()
     {
+        Particles.SetActive(false);
         Explosion.SetActive(true);
         isExploding = true;
     }

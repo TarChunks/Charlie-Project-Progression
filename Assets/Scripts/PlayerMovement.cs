@@ -58,9 +58,13 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] string shaderToggle2xTName = "_TextureToggle";
     [SerializeField] string shaderToggle3xTName = "_TextureToggle";
 
+    //Particle system
+    public GameObject shieldParticles;
+
     //sets position of x-zpos to the current position of the object
     void Start()
     {
+        shieldParticles.SetActive(false);
         playerrb = GetComponent<Rigidbody>();
         xPos = transform.position.x;
         yPos = transform.position.y;
@@ -71,6 +75,11 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         gracePeriodTimer += Time.deltaTime;
+        if (gracePeriodTimer >= gracePeriodTime && shieldParticles.activeInHierarchy == true)
+        {
+            shieldParticles.SetActive(false);
+        }
+
         if (Keyboard.current.dKey.isPressed)
         {
             xforce = playerSpeed;
@@ -171,7 +180,8 @@ public class PlayerMovement : MonoBehaviour
         {
             isShield = false;
             shieldObj.SetActive(false);
-            gracePeriodTime = 0.0f;
+            shieldParticles.SetActive(true);
+            gracePeriodTimer = 0.0f;
             Debug.Log("Hit Shield");
         }
         else if (isShield == false && gracePeriodTimer >= gracePeriodTime)
