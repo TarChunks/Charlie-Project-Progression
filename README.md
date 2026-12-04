@@ -15,6 +15,17 @@ Pictured below: Materials with textures and normals applied to them (in the foll
 <img width="445" height="861" alt="Screenshot 2026-12-04 114138" src="https://github.com/user-attachments/assets/c38d2a4a-280f-462c-a2fc-d2fdd6de2a94" />
 <img width="450" height="848" alt="Screenshot 2026-12-04 114153" src="https://github.com/user-attachments/assets/55874556-8634-4a8b-b53e-abdebb3bc5e1" />\
 \
+Pictured below: All of the roughness textures and normal textures made for this final project (NOTE ADOBE SUBSTANCE 3D PAINTER WAS USED IN THE CREATION OF THESE TEXTURES)\
+Order is as follows (Walls, wall corners, floors, UFO body)\
+<img width="1024" height="1024" alt="Wall True Fixed_DefaultMaterial_Roughness" src="https://github.com/user-attachments/assets/81c3679f-71d2-4e9f-984d-022a8917e07a" />\
+<img width="1024" height="1024" alt="Wall True Fixed_DefaultMaterial_Normal" src="https://github.com/user-attachments/assets/ffd79b7a-c817-4020-832a-6b3a4d01f07f" />\
+<img width="1024" height="1024" alt="Wall Corner True Fixed_DefaultMaterial_Roughness" src="https://github.com/user-attachments/assets/21bcf688-9932-4b57-bc72-51f9c121c7fc" />\
+<img width="1024" height="1024" alt="Wall Corner True Fixed_DefaultMaterial_Normal" src="https://github.com/user-attachments/assets/f3acb63d-44e1-4590-8d84-d3407595f3ba" />\
+<img width="1024" height="1024" alt="floor better_Material_Roughness" src="https://github.com/user-attachments/assets/934155a0-b951-4f38-a03b-f283d5400c78" />\
+<img width="1024" height="1024" alt="floor better_Material_Normal" src="https://github.com/user-attachments/assets/67556209-1d8f-47a9-9de1-a6c2c019119b" />\
+<img width="1024" height="1024" alt="Player Character_Material Base_Roughness" src="https://github.com/user-attachments/assets/928f63a1-f9f9-4e27-ae0c-ffdc9d5286f3" />\
+<img width="1024" height="1024" alt="Player Character_Material Base_Normal" src="https://github.com/user-attachments/assets/0c7b04da-18ad-4c08-a66a-3e2b083a8dcb" />\
+\
 Pictured below: Shader Graphs of each material (in the following order, walls/wall corners, floors, UFO body) note the toggles that are used to toggle the textures and normals on and off\
 <img width="436" height="295" alt="Screenshot 2026-12-04 114658" src="https://github.com/user-attachments/assets/a9c972f5-faf4-407f-8b4a-18d1d56fbcc0" />\
 <img width="569" height="351" alt="Screenshot 2026-12-04 114827" src="https://github.com/user-attachments/assets/950d4125-7732-4a35-801e-b01263f70714" />\
