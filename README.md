@@ -57,8 +57,9 @@ Pictured below: The code for the shield that causes the particles to disappear w
 Decals:\
 Star Crash has decals that are applied to the floor through code. A prefab of a decal projector containing a crater texture was made. Then the script for the star was changed so that a decal projector is spawned whenever a star hits the floor. This makes the ground look more interesting and dynamic.\
 \
-Pictured below: The texture used for the decal in Star Crash.\
+Pictured below: The texture used for the decal in Star Crash. Below that is the prefab that was created with a projector to project that decal onto surfaces with.\
 <img width="1024" height="1024" alt="Decal Texture Transparent" src="https://github.com/user-attachments/assets/f9dee38d-a78a-475f-b8dc-551de0782c43" />\
+<img width="545" height="283" alt="Screenshot 2026-12-04 140641" src="https://github.com/user-attachments/assets/96259420-2675-4de5-b0bc-6cb043e11f96" />\
 \
 Pictured below: The code that spawns decal projectors when stars hit the ground.\
 <img width="296" height="24" alt="Screenshot 2026-12-04 120203" src="https://github.com/user-attachments/assets/d1505218-8778-4c86-83ce-0118e48da0bd" />\
