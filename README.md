@@ -64,3 +64,6 @@ Pictured below: The Shader Graph of the shield texture\
 \
 Reflection:\
 I feel no need to beat around the bush, Star Crash is a game that was conceptualised, designed and created in a rush that sought to meet all of the criteria for the Computer Graphics projects with as little time spent and as little wiggle room that could lead to catastrophic time losses as possible. Because of this there really isn’t much in terms of dropped mechanics as my thought process was mostly dedicated towards thinking of the utilitarian basic needs of a project of this type rather than the kind of extra, out of the box ideas that would end up being scrapped. The only conceptualised feature that failed to make it to the final game was a particle system that would spray sparks whenever you bumped into the wall. As I had already implemented two different particle systems I figured that implementing a third wouldn’t do much to show off any unique skills I learned and it did not provide a practical gameplay element in the same way that the particle system attached to the invincibility frames of the shield did so it was ultimately dropped.\
+\
+Links:\
+https://youtu.be/_1v_jv5og_g
