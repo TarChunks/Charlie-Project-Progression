@@ -12,6 +12,8 @@ public class Star : MonoBehaviour
     float xval = 0.05f;
     float yval = 0.05f;
     float zval = 0.05f;
+
+    public GameObject Crater;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -43,6 +45,8 @@ public class Star : MonoBehaviour
     // Update is called once per frame
     private void OnCollisionEnter(Collision collision)
     {
+        Vector3 transformCrater = new Vector3(90, transform.rotation.y, transform.rotation.z);
+        Instantiate(Crater, transform.position, Quaternion.Euler(transformCrater));
         Explode();
     }
 
