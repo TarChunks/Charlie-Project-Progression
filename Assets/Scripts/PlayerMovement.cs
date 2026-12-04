@@ -37,6 +37,8 @@ public class PlayerMovement : MonoBehaviour
 
     public float boolTemp1;
     public float boolTemp2;
+    public float boolTemp3;
+    public float boolTemp4;
 
     public GameObject LoseScreen;
     public GameObject WinScreen;
@@ -45,6 +47,16 @@ public class PlayerMovement : MonoBehaviour
     public GameObject shieldObj;
     float gracePeriodTimer;
     public float gracePeriodTime = 2.0f;
+
+    //Texture Toggles
+    public Material MaterialT1;
+    public Material MaterialT2;
+    public Material MaterialT3;
+    public Material MaterialT4;
+
+    [SerializeField] string shaderToggle1xTName = "_TextureToggle";
+    [SerializeField] string shaderToggle2xTName = "_TextureToggle";
+    [SerializeField] string shaderToggle3xTName = "_TextureToggle";
 
     //sets position of x-zpos to the current position of the object
     void Start()
@@ -116,6 +128,23 @@ public class PlayerMovement : MonoBehaviour
             boolTemp2 = Toggle(shaderValue2);
             Material4.SetFloat("_EmissionToggle", boolTemp1);
             Material5.SetFloat("_EmissionToggle", boolTemp2);
+        }
+
+
+        if (Keyboard.current.tKey.wasPressedThisFrame)
+        {
+            float shaderValue1 = MaterialT1.GetFloat(shaderToggle1xTName);
+            float shaderValue2 = MaterialT2.GetFloat(shaderToggle1xTName);
+            float shaderValue3 = MaterialT3.GetFloat(shaderToggle2xTName);
+            float shaderValue4 = MaterialT4.GetFloat(shaderToggle3xTName);
+            boolTemp1 = Toggle(shaderValue1);
+            boolTemp2 = Toggle(shaderValue2);
+            boolTemp3 = Toggle(shaderValue3);
+            boolTemp4 = Toggle(shaderValue4);
+            MaterialT1.SetFloat("_TextureToggle", boolTemp1);
+            MaterialT2.SetFloat("_TextureToggle", boolTemp2);
+            MaterialT3.SetFloat("_TextureToggle", boolTemp3);
+            MaterialT4.SetFloat("_TextureToggle", boolTemp4);
         }
     }
 

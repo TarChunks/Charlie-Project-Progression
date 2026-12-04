@@ -242,7 +242,7 @@ PrefabInstance:
     - target: {fileID: 303382176257212566, guid: 1460a63414501d14caed6543122d47ec, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
+      objectReference: {fileID: 2100000, guid: 5b7d4c6c700609642a3609bce0ed6ddd, type: 2}
     - target: {fileID: 1476891128042159097, guid: 1460a63414501d14caed6543122d47ec, type: 3}
       propertyPath: m_LocalPosition.x
       value: -13.5
@@ -581,7 +581,7 @@ PrefabInstance:
     - target: {fileID: 5734033169723969574, guid: 3bfee462cbef6f145ac81a3ba9647e36, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
+      objectReference: {fileID: 2100000, guid: c558f74ef4fa0904b9ab9d5f6ac612c2, type: 2}
     - target: {fileID: 6094387041646932467, guid: 3bfee462cbef6f145ac81a3ba9647e36, type: 3}
       propertyPath: m_Name
       value: Wall A
@@ -750,7 +750,7 @@ PrefabInstance:
     - target: {fileID: 303382176257212566, guid: 1460a63414501d14caed6543122d47ec, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
+      objectReference: {fileID: 2100000, guid: 5b7d4c6c700609642a3609bce0ed6ddd, type: 2}
     - target: {fileID: 1476891128042159097, guid: 1460a63414501d14caed6543122d47ec, type: 3}
       propertyPath: m_LocalPosition.x
       value: 13.5
@@ -1140,7 +1140,7 @@ PrefabInstance:
     - target: {fileID: 303382176257212566, guid: 1460a63414501d14caed6543122d47ec, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
+      objectReference: {fileID: 2100000, guid: 5b7d4c6c700609642a3609bce0ed6ddd, type: 2}
     - target: {fileID: 1476891128042159097, guid: 1460a63414501d14caed6543122d47ec, type: 3}
       propertyPath: m_LocalPosition.x
       value: -13.5
@@ -1445,7 +1445,7 @@ PrefabInstance:
     - target: {fileID: 303382176257212566, guid: 1460a63414501d14caed6543122d47ec, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
+      objectReference: {fileID: 2100000, guid: 5b7d4c6c700609642a3609bce0ed6ddd, type: 2}
     - target: {fileID: 1476891128042159097, guid: 1460a63414501d14caed6543122d47ec, type: 3}
       propertyPath: m_LocalPosition.x
       value: 13.5
@@ -1506,7 +1506,7 @@ PrefabInstance:
     - target: {fileID: 5734033169723969574, guid: 3bfee462cbef6f145ac81a3ba9647e36, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
+      objectReference: {fileID: 2100000, guid: c558f74ef4fa0904b9ab9d5f6ac612c2, type: 2}
     - target: {fileID: 6094387041646932467, guid: 3bfee462cbef6f145ac81a3ba9647e36, type: 3}
       propertyPath: m_Name
       value: Wall C
@@ -1760,23 +1760,30 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   playerSpeed: 1
   Material1: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
-  Material2: {fileID: 2100000, guid: 81092f9f20f8cef48aa1941796d1a8a5, type: 2}
   Material3: {fileID: 2100000, guid: 118e4ff9d1e234e49bae4fc743fcfa8d, type: 2}
   Material4: {fileID: 2100000, guid: 67081e94c6c020b47a4ca56b018b3b6e, type: 2}
   Material5: {fileID: 2100000, guid: 14712a314769d724dbc6cbb7aec6eb25, type: 2}
   shaderToggle1x1Name: _ToggleSmooth
   shaderToggle1x2Name: _ToggleMetal
-  shaderToggle2x1Name: _BaseBool
   shaderToggle3x1Name: _ShininessToggle
   shaderToggle3x2Name: _SmoothnessToggle
   shaderToggle4x1Name: _EmissionToggle
   boolTemp1: 0
   boolTemp2: 0
+  boolTemp3: 0
+  boolTemp4: 0
   LoseScreen: {fileID: 582568426}
   WinScreen: {fileID: 1759001381}
   isShield: 0
   shieldObj: {fileID: 611754314}
   gracePeriodTime: 2
+  MaterialT1: {fileID: 2100000, guid: c558f74ef4fa0904b9ab9d5f6ac612c2, type: 2}
+  MaterialT2: {fileID: 2100000, guid: 5b7d4c6c700609642a3609bce0ed6ddd, type: 2}
+  MaterialT3: {fileID: 2100000, guid: 81092f9f20f8cef48aa1941796d1a8a5, type: 2}
+  MaterialT4: {fileID: 2100000, guid: b614954ebb6d95f47aeaa708d5ffe2be, type: 2}
+  shaderToggle1xTName: _TextureToggle
+  shaderToggle2xTName: _TextureToggle
+  shaderToggle3xTName: _TextureToggle
 --- !u!114 &1353633816
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1915,7 +1922,7 @@ PrefabInstance:
     - target: {fileID: 5734033169723969574, guid: 3bfee462cbef6f145ac81a3ba9647e36, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
+      objectReference: {fileID: 2100000, guid: c558f74ef4fa0904b9ab9d5f6ac612c2, type: 2}
     - target: {fileID: 6094387041646932467, guid: 3bfee462cbef6f145ac81a3ba9647e36, type: 3}
       propertyPath: m_Name
       value: Wall B
@@ -2428,7 +2435,7 @@ PrefabInstance:
     - target: {fileID: 5734033169723969574, guid: 3bfee462cbef6f145ac81a3ba9647e36, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: de6fbdc22e9559d44bfa5e5e8a971a54, type: 2}
+      objectReference: {fileID: 2100000, guid: c558f74ef4fa0904b9ab9d5f6ac612c2, type: 2}
     - target: {fileID: 6094387041646932467, guid: 3bfee462cbef6f145ac81a3ba9647e36, type: 3}
       propertyPath: m_Name
       value: Wall D
