@@ -2,6 +2,9 @@ Charlie Final Project README\
 Written by: Charlie Burnham\
 Game Name: Star Crash\
 \
+Proposal:\
+Star Crash is a game where you play as a UFO collecting coins while avoiding falling stars. The game features 1 hit kills meaning getting too close to the falling stars explosions means an immediate game over. The only way to save yourself from instant death is by collecting the shield power up that spawns in after a random duration, this shield allows the player to take on extra hit before dying, giving a long invincibility period after being hit. The player must collect 10 coins to win the game, if they take too long a large slow red star will spawn in and begin chasing the player, to encourage players to play faster.\
+\
 Part 1:\
 \
 Multiple objects in Star Crash have been given proper texturing and normal mapping to make the game more visually interesting and prevent the game from appearing flat. Game objects given both textures and normals include the walls, flooring and the body of the UFO. All textures were made using Adobe Substance 3D Painter. The textures applied to these game objects are colourless so that their tints could be manually adjusted and tweaked using Shader Graph. I chose to do this because I wanted the opportunity to see how these textures would look like in Unity's engine before choosing what colour they'd be. All textures and normals can be disabled while playing the game by pressing the T key.\
@@ -36,3 +39,5 @@ Pictured below: The grey texture with a white line that scrolls around the shiel
 \
 Pictured below: The Shader Graph of the shield texture\
 \
+Reflection:\
+I feel no need to beat around the bush, Star Crash is a game that was conceptualised, designed and created in a rush that sought to meet all of the criteria for the Computer Graphics projects with as little time spent and as little wiggle room that could lead to catastrophic time losses as possible. Because of this there really isn’t much in terms of dropped mechanics as my thought process was mostly dedicated towards thinking of the utilitarian basic needs of a project of this type rather than the kind of extra, out of the box ideas that would end up being scrapped. The only conceptualised feature that failed to make it to the final game was a particle system that would spray sparks whenever you bumped into the wall. As I had already implemented two different particle systems I figured that implementing a third wouldn’t do much to show off any unique skills I learned and it did not provide a practical gameplay element in the same way that the particle system attached to the invincibility frames of the shield did so it was ultimately dropped.\
