@@ -1,5 +1,6 @@
 using JetBrains.Annotations;
 using System;
+using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -64,6 +65,11 @@ public class PlayerMovement : MonoBehaviour
     
     //Game Design Exclusives
     bool isOver = false;
+    public bool winCon = false;
+    public TMP_Text score;
+    public TMP_Text wintext;
+    public TMP_Text losetext;
+    public PlayerCollision playcol;
 
     //sets position of x-zpos to the current position of the object
     void Start()
@@ -207,21 +213,32 @@ public class PlayerMovement : MonoBehaviour
         }
         else if (isShield == false && gracePeriodTimer >= gracePeriodTime)
         {
-            gameObject.GetComponent<MeshRenderer>().enabled = false;
-            LoseScreen.SetActive(true);
-            isOver = true;
-            Debug.Log("Died " + isOver);
+            if (winCon == false)
+            {
+                gameObject.GetComponent<MeshRenderer>().enabled = false;
+                LoseScreen.SetActive(true);
+                losetext.text = "GAME OVER\n\nfinal score: \n" + playcol.coinWinCount;
+            }
+
+            else if (winCon == true)
+            {
+                WinScreen.SetActive(true);
+                wintext.text = "You Won!\n\nfinal score: \n" + playcol.coinWinCount;
+            }
+            score.gameObject.SetActive(false);
+                isOver = true;
+            Debug.Log("Now over " + isOver);
             Time.timeScale = 0.0f;
         }
     }
 
-    public void PlayerWin()
-    {
-        WinScreen.SetActive(true);
-        isOver = true;
-        Debug.Log("Won " + isOver);
-        Time.timeScale = 0.0f;
-    }
+    //public void PlayerWin()
+    //{
+    //    WinScreen.SetActive(true);
+    //    isOver = true;
+    //    Debug.Log("Won " + isOver);
+    //    Time.timeScale = 0.0f;
+    //}
 
     public float Toggle(float toggle)
     {

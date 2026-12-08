@@ -8,6 +8,7 @@ TagManager:
   - Star
   - Power Up
   - Manager
+  - Wall
   layers:
   - Default
   - TransparentFX
