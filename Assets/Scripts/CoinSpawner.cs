@@ -46,7 +46,7 @@ public class CoinSpawner : MonoBehaviour
 
     void SpawnCoin()
     {
-        Debug.Log(timeTime);
+        //Debug.Log(timeTime);
         int i = 0;
         while (SpawnCoinLoop == false)
         {

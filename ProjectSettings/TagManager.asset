@@ -7,6 +7,7 @@ TagManager:
   - Coin
   - Star
   - Power Up
+  - Manager
   layers:
   - Default
   - TransparentFX

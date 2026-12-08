@@ -4,6 +4,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.InputSystem.LowLevel;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class PlayerMovement : MonoBehaviour
@@ -60,6 +61,9 @@ public class PlayerMovement : MonoBehaviour
 
     //Particle system
     public GameObject shieldParticles;
+    
+    //Game Design Exclusives
+    bool isOver = false;
 
     //sets position of x-zpos to the current position of the object
     void Start()
@@ -73,6 +77,8 @@ public class PlayerMovement : MonoBehaviour
         MaterialT2.SetFloat("_TextureToggle", 1.0f);
         MaterialT3.SetFloat("_TextureToggle", 1.0f);
         MaterialT4.SetFloat("_TextureToggle", 1.0f);
+
+        isOver = false;
     }
 
     //checks if keys are held
@@ -159,6 +165,17 @@ public class PlayerMovement : MonoBehaviour
             MaterialT3.SetFloat("_TextureToggle", boolTemp3);
             MaterialT4.SetFloat("_TextureToggle", boolTemp4);
         }
+        //Game Design Exclusives
+
+        if (Keyboard.current.spaceKey.wasPressedThisFrame && isOver == true)
+        {
+            Time.timeScale = 1.0f;
+            Debug.Log("Space read " + isOver);
+            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            isOver = false;
+        }
+
+        //Debug.Log("Fully Updated");
     }
 
     //applies the final force
@@ -190,8 +207,10 @@ public class PlayerMovement : MonoBehaviour
         }
         else if (isShield == false && gracePeriodTimer >= gracePeriodTime)
         {
-            Destroy(gameObject);
+            gameObject.GetComponent<MeshRenderer>().enabled = false;
             LoseScreen.SetActive(true);
+            isOver = true;
+            Debug.Log("Died " + isOver);
             Time.timeScale = 0.0f;
         }
     }
@@ -199,6 +218,8 @@ public class PlayerMovement : MonoBehaviour
     public void PlayerWin()
     {
         WinScreen.SetActive(true);
+        isOver = true;
+        Debug.Log("Won " + isOver);
         Time.timeScale = 0.0f;
     }
 

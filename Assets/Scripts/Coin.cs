@@ -4,7 +4,7 @@ public class Coin : MonoBehaviour
 {
     public GameObject spawnObject;
     public CoinSpawner spawner;
-    public int position;
+    //public int position;
     public Vector3 spin = new Vector3(0, 1, 0);
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -12,12 +12,11 @@ public class Coin : MonoBehaviour
     {
         spawnObject = GameObject.Find("CoinManager");
         spawner = spawnObject.GetComponent<CoinSpawner>();
-        position = spawner.coinPos;
+        //position = spawner.coinPos;
     }
 
     void FixedUpdate()
     {
         transform.Rotate(spin);
-
     }
 }

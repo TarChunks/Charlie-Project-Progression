@@ -1301,12 +1301,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::StarSpawner
   Star: {fileID: 6210847847228550285, guid: 92f02a85d914b9d49b8135c69f84e393, type: 3}
   TimerStar: {fileID: 6391168138459384192, guid: ad21c4dd46d8482479ab3f5ca9f14a83, type: 3}
-  PowerUp: {fileID: 1977540912266580345, guid: 56072986527b351449b2ea52ad612d93, type: 3}
   starCooldownTime: 2.5
   starTimerCooldownTime: 30
-  powerUpTime: 0
   spawnHeight: 20
-  powerUpSpawnHeight: 2
 --- !u!4 &909369311
 Transform:
   m_ObjectHideFlags: 0
@@ -4100,7 +4097,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCollision
   playerrb: {fileID: 1353633810}
   movement: {fileID: 1353633815}
-  spawner: {fileID: 1838537676}
+  spawner: {fileID: 1838537677}
   coinWinCount: 0
   gracePeriodTime: 2
 --- !u!1 &1415959708
@@ -4535,6 +4532,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1838537675}
   - component: {fileID: 1838537676}
+  - component: {fileID: 1838537677}
   m_Layer: 0
   m_Name: CoinManager
   m_TagString: Untagged
@@ -4568,7 +4566,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1838537673}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 44b51bf3bb641714bbfdb26a3db99405, type: 3}
   m_Name: 
@@ -4583,6 +4581,25 @@ MonoBehaviour:
   coinCap: 4
   spawnTime: 5
   coinPos: 0
+--- !u!114 &1838537677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1838537673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58c23b3b9b3581945a3ac1d1d6a27af8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CoinSpawnerNeo
+  spawner: {fileID: 1838537673}
+  coin: {fileID: 4616825681554167383, guid: 8c9ee06f34c67a64dbfeec400155918a, type: 3}
+  coinCap: 4
+  coinCount: 0
+  spawnTime: 5
+  shield: {fileID: 1977540912266580345, guid: 56072986527b351449b2ea52ad612d93, type: 3}
+  shieldSpawn: 0
 --- !u!1 &1902633399
 GameObject:
   m_ObjectHideFlags: 0

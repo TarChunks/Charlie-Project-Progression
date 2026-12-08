@@ -39,8 +39,8 @@ public class Star : MonoBehaviour
             zval += 0.01f;
             ExplosionTimeInterval += 0.1f;
         }
-        Debug.Log(ExplosionTime);
-        Debug.Log(ExplosionTimeInterval);
+        //Debug.Log(ExplosionTime);
+        //Debug.Log(ExplosionTimeInterval);
     }
 
     // Update is called once per frame
